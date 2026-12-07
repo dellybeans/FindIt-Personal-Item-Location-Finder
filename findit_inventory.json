@@ -1,0 +1,38 @@
+[
+    {
+        "name": "Passport",
+        "room": "Bedroom",
+        "location": "Wardrobe – top drawer, inside a document pouch",
+        "notes": "Indian passport stored safely with important travel documents."
+    },
+    {
+        "name": "Emirates ID",
+        "room": "Study Room",
+        "location": "Blue document folder – second compartment",
+        "notes": "- Original Emirates ID kept with other important identification documents."
+    },
+    {
+        "name": "NOL Card",
+        "room": "Living Room",
+        "location": "Wallet – front card slot",
+        "notes": "RTA travel card used for daily metro and bus journeys."
+    },
+    {
+        "name": "Student ID",
+        "room": "Bedroom",
+        "location": "University backpack – front zip pocket",
+        "notes": "University student identification card used on campus."
+    },
+    {
+        "name": "House Keys",
+        "room": "Living Room",
+        "location": "Key holder near the main entrance",
+        "notes": "Main house keys attached to a small keychain. Keep accessible before leaving home."
+    },
+    {
+        "name": "Driving licence",
+        "room": "Bedroom",
+        "location": "Wardrobe – top drawer",
+        "notes": "Important personal document"
+    }
+]
